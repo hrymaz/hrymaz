@@ -18,7 +18,7 @@
 ## 💻 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,go,python,git,github,vscode" />
+ 
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,go,python,git,github,vscode" />
 </p>
 
