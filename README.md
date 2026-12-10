@@ -1,14 +1,16 @@
+<h1 align="center">
+  Mohamed Hrymaz
+</h1>
 
-<h1 align="center">Mohamed Hrymaz</h1>
+<h3 align="center">
+  Aspiring Full Stack Developer | Morocco 🇲🇦
+</h3>
 
-<h3 align="center">Aspiring Full Stack Developer | Morocco 🇲🇦</h3>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=FF0000&center=true&vCenter=true&width=650&lines=MR.+ROBOT;HELLO%2C+FRIEND.;CONTROL+IS+AN+ILLUSION.;WELCOME+TO+THE+SYSTEM." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=FF0000&center=true&vCenter=true&width=650&lines=MR.+ROBOT;HELLO%2C+FRIEND.;QUESTION+EVERYTHING.;FIGHT+THE+SYSTEM." />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=2&section=header" />
-</p>
+---
 
 ## 👨‍💻 About Me
 
@@ -20,8 +22,8 @@
 - 🐍 Learning Python
 - 🗄️ Learning SQL & MySQL
 - 🐳 Exploring Docker & Containers
-- 🔴 Interested in cybersecurity aesthetics and modern web development
-- 🚀 Building, Learning & Shipping
+- 🎨 Interested in modern and responsive web design
+- 🚀 Building • Learning • Shipping
 
 ---
 
@@ -59,23 +61,6 @@
 - SQL Queries
 - Docker & Containerization
 - Full Stack Development
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hrymaz&show_icons=true&theme=dark&title_color=FF0000&icon_color=FF0000&text_color=ffffff&bg_color=0d0d0d&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hrymaz&layout=compact&theme=dark&title_color=FF0000&text_color=ffffff&bg_color=0d0d0d&hide_border=true" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=hrymaz&theme=dark&background=0D0D0D&ring=FF0000&fire=FF0000&currStreakLabel=FF0000&hide_border=true" />
-</p>
 
 ---
 
