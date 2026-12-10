@@ -1,3 +1,4 @@
+
 <h1 align="center">
   Mohamed Hrymaz
 </h1>
@@ -7,7 +8,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2500&pause=1000&color=FF0000&center=true&vCenter=true&width=650&lines=MR.+ROBOT;HELLO%2C+FRIEND.;QUESTION+EVERYTHING.;FIGHT+THE+SYSTEM." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=2500&pause=1200&color=FF0000&center=true&vCenter=true&width=700&lines=MR.+ROBOT;HELLO%2C+FRIEND.;QUESTION+EVERYTHING.;PRIVACY+IS+FREEDOM.;CONTROL+IS+AN+ILLUSION." />
 </p>
 
 ---
@@ -40,16 +41,16 @@
 
 ---
 
-## 🛠️ Technologies
+## 🛠️ Technologies & Tools
 
-| Category | Technologies |
-|---|---|
-| Frontend | HTML, CSS, JavaScript, Tailwind CSS |
-| Backend | PHP, Go, Python |
-| Database | SQL, MySQL |
-| DevOps | Docker |
-| Tools | VS Code, Git, GitHub |
-| Other | JSON, LocalStorage, APIs |
+| ⚡ Category | 💻 Technologies |
+|:---:|:---|
+| 🎨 Frontend | HTML • CSS • JavaScript • Tailwind CSS |
+| ⚙️ Backend | PHP • Go • Python |
+| 🗄️ Database | SQL • MySQL |
+| 🐳 DevOps | Docker |
+| 🔧 Development Tools | VS Code • Git • GitHub |
+| 🔗 Web Technologies | REST APIs • JSON • LocalStorage |
 
 ---
 
