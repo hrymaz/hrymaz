@@ -2,7 +2,7 @@
 ### Aspiring Full Stack Developer | Morocco
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Web+Development;HTML+%7C+CSS+%7C+JavaScript;Tailwind+CSS+%7C+PHP;Go+%7C+Python;SQL+%7C+MySQL;Docker+%7C+Containers;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&duration=2500&pause=1000&color=FF0000&center=true&vCenter=true&width=900&lines=MR.+ROBOT;HELLO%2C+FRIEND.;CONTROL+IS+AN+ILLUSION.;WELCOME+TO+THE+SYSTEM." />
 </p>
 
 ---
